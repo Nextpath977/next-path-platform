@@ -4,3 +4,54 @@
 @media(max-width:600px){.nav{height:auto;padding:17px 5%;align-items:flex-start}.navlinks{gap:12px;font-size:12px;flex-wrap:wrap;justify-content:flex-end}.navlinks a:nth-child(1),.navlinks a:nth-child(2){display:none}.hero{padding-top:65px}.hero h1{letter-spacing:-1.6px}.heroText{font-size:15px}.cards,.branchGrid,.planGrid,.join{grid-template-columns:1fr}.searchSection h2,.branches h2,.plans h2,.join h2{font-size:27px}.searchbox{gap:5px}.searchbox input{font-size:12px}.searchbox button{padding:12px}.branch{min-height:200px}footer{flex-direction:column;gap:12px;text-align:center}}
 
 .branchLogo{width:100%;max-width:190px;height:100px;object-fit:contain;object-position:left center;margin:0 0 18px;border-radius:8px;background:#ffffff;padding:6px}.buildLogo{max-width:150px}.branch h3{margin-top:4px}
+
+
+/* Account and authentication screens */
+.authPage,.accountPage{min-height:100vh;background:#f5f8fc;color:var(--ink)}
+.authTop,.accountHeader{display:flex;align-items:center;justify-content:space-between;padding:22px 7%;background:#fff;border-bottom:1px solid var(--line)}
+.authTop>a:last-child,.accountFooter a{font-size:13px;color:#4269a7;font-weight:700}
+.authCard{width:min(100% - 32px,500px);margin:55px auto;padding:34px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 18px 50px #14243a0c}
+.authCard h1,.accountWelcome h1{font:800 32px Manrope;letter-spacing:-1px;margin:12px 0}
+.authIntro,.muted{color:var(--muted);font-size:14px;line-height:1.6}
+.authTabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:#f1f4f9;padding:5px;border-radius:10px;margin:25px 0}
+.authTabs button{border:0;background:transparent;padding:11px;border-radius:8px;font-weight:700;color:#68778b;cursor:pointer}
+.authTabs button.active{background:#fff;color:#225bd1;box-shadow:0 2px 8px #172b450e}
+.authForm,.stackForm{display:grid;gap:15px}
+.authForm label,.stackForm label{display:grid;gap:7px;font-size:13px;font-weight:700;color:#34445a}
+.authForm input,.authForm select,.stackForm input,.stackForm select,.stackForm textarea,.accountSearch{width:100%;border:1px solid #dce4ef;border-radius:9px;padding:12px 13px;font:14px 'DM Sans';color:var(--ink);background:#fff;outline:none}
+.authForm input:focus,.authForm select:focus,.stackForm input:focus,.stackForm select:focus,.stackForm textarea:focus,.accountSearch:focus{border-color:#6b95e8;box-shadow:0 0 0 3px #2563eb15}
+.authSubmit{border:0;border-radius:9px;padding:13px 18px;background:#2563eb;color:white;font-weight:700;cursor:pointer}
+.authSubmit:disabled,.smallPrimary:disabled{opacity:.6;cursor:wait}
+.authMessage,.accountNotice{padding:12px 14px;border-radius:9px;background:#eef5ff;color:#214f9c;font-size:13px;line-height:1.5}
+.authFine{font-size:11px;color:#8794a7;line-height:1.5;margin-top:18px}
+.accountHeader>div{display:flex;align-items:center;gap:14px;font-size:12px;color:var(--muted)}
+.smallButton,.smallPrimary{border:0;border-radius:8px;padding:9px 13px;background:#eaf1ff;color:#2459bc;font-weight:700;cursor:pointer}
+.accountWelcome{padding:45px 7% 25px}
+.accountWelcome p{color:var(--muted);font-size:14px}
+.accountNotice{margin:0 7% 20px}
+.accountGrid{padding:0 7% 55px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.accountPanel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:23px;min-width:0}
+.accountPanel h2{font:700 19px Manrope;margin:0 0 8px}
+.widePanel{grid-column:1/-1}
+.stackForm{margin-top:18px}
+.stackForm textarea{resize:vertical}
+.statusLine{font-size:12px;color:var(--muted);margin:14px 0 0}
+.twoFields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.accountSearch{margin:12px 0 18px}
+.listingGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.listingCard{border:1px solid var(--line);border-radius:11px;padding:16px;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.listingCard h3{font:700 16px Manrope;margin:3px 0}
+.listingCard p{font-size:12px;line-height:1.5;margin:0;color:#596a80}
+.listingCard>strong{font-size:13px;margin-top:4px}
+.smallPrimary{margin-top:7px;background:#2563eb;color:white}
+.requestList{display:grid;gap:10px}
+.requestList article{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:14px}
+.requestList p{font-size:13px;color:#596a80;margin:6px 0}
+.requestList small{font-size:11px;color:#8a96a8}
+.requestStatus{font-size:11px;text-transform:capitalize;border-radius:20px;background:#fff4dc;color:#95620d;padding:6px 9px;white-space:nowrap}
+.accountFooter{display:flex;justify-content:space-between;padding:22px 7%;border-top:1px solid var(--line);font-size:11px;color:#8390a2}
+.joinActions{display:flex;gap:12px;align-items:center;flex-wrap:wrap;align-content:center}
+.joinActions .secondary{color:#fff;border-color:#ffffff55;background:#ffffff12}
+.joinActions .notice{flex-basis:100%;margin:4px 0 0;font-size:12px}
+@media(max-width:800px){.accountGrid{grid-template-columns:1fr}.widePanel{grid-column:auto}.listingGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.authTop,.accountHeader{padding:17px 5%}.authCard{padding:24px;margin:28px auto}.accountWelcome{padding:32px 5% 20px}.accountGrid{padding:0 5% 35px}.accountHeader>div span{display:none}.listingGrid{grid-template-columns:1fr}.twoFields{grid-template-columns:1fr}.accountFooter{padding:18px 5%;gap:12px;flex-direction:column}.joinActions{flex-direction:column;align-items:flex-start}}
